@@ -1,0 +1,21 @@
+# build outputs & bundles (Releases carry the APK)
+*.apk
+*.zip
+
+# Android / Gradle
+android/local.properties
+android/app/build/
+android/.gradle/
+android/build/
+android/captures/
+*.iml
+.idea/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# never commit credentials, even accidentally
+*.keystore
+*.jks
+.env

@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.gearlingsacademy.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.gearlingsacademy.app"
+        minSdk 21          // Fire OS 5 (2015) and newer
+        targetSdk 34
+        versionCode 4
+        versionName "1.2.1"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+// No dependencies on purpose: plain WebView, zero libraries, zero network.
